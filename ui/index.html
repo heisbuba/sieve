@@ -1,0 +1,41 @@
+<!doctype html><meta charset="utf-8" /><link rel="stylesheet" href="styles.css" />
+<header>
+  <h1>
+    <button id="backButton" class="icon" title="Back" aria-label="Back" hidden></button
+    ><svg class="logo" aria-hidden="true" viewBox="0 0 22 22">
+      <circle cx="4" cy="4" r="2.4" />
+      <circle cx="11" cy="4" r="2.4" />
+      <circle cx="18" cy="4" r="2.4" />
+      <circle cx="7.5" cy="11" r="2.4" />
+      <circle cx="14.5" cy="11" r="2.4" />
+      <circle cx="11" cy="18" r="2.4" /></svg
+    ><span id="title">Sieve</span>
+  </h1>
+  <span
+    ><button id="floatButton" class="icon" title="Open floating window" aria-label="Open floating window"></button
+    ><button id="settingsButton" class="icon"></button
+    ><input type="checkbox" role="switch" id="savingSwitch" aria-label="Saving on"
+  /></span>
+</header>
+<div id="searchBar">
+  <span id="tagChips"></span
+  ><input type="search" id="searchBox" placeholder="Search history" aria-label="Search history" /><button
+    id="tagButton"
+    class="icon"
+    title="Filter by tag"
+    aria-label="Filter by tag"
+  ></button>
+  <div id="tagMenu" hidden></div>
+</div>
+<div id="agePills" class="pills" hidden></div>
+<nav id="tabs"></nav>
+<p id="problem" role="alert" hidden></p>
+<main id="content"></main>
+<footer>
+  <span id="version"></span>
+  <a href="https://github.com/heisbuba/sieve" target="_blank" rel="noopener">GitHub</a>
+  <a href="/" target="_blank" rel="noopener">Donate</a>
+</footer>
+<section id="mergePanel" hidden></section>
+<input type="file" id="importFile" accept=".json" hidden />
+<script type="module" src="app.js"></script>
